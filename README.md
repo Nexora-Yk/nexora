@@ -38,4 +38,4 @@ Apache-2.0. Proyek ini adalah fork dari multi-agent-account-manager oleh ldjx7; 
 
 ## NexoraTalk 💬
 
-Repo ini juga memuat **[NexoraTalk](nexoratalk/)** — aplikasi chat Android untuk mengelola banyak akun Muse dalam satu tempat: chat langsung + grup divisi, voice note, telepon suara, siaran ke semua akun, tema gradasi gelap dengan ikon per tema. Detail, fitur, dan cara instalnya ada di [nexoratalk/README.md](nexoratalk/README.md). APK rilisnya dibagikan gratis lewat halaman Releases.
+NexoraTalk kini punya repo sendiri: [Nexora-Yk/NexoraTalk](https://github.com/Nexora-Yk/NexoraTalk) — semua akun Muse dalam satu aplikasi Android. Unduh rilisnya di sana.
